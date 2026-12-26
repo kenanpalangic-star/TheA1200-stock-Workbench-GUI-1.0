@@ -125,3 +125,5 @@ The source archive includes our activation scripts, C sources for both ARM helpe
 Our own code is distributed under the MIT license. The original Pandory launcher is **not** MIT-licensed by this project. The project maintainer has confirmed Team Pandory's permission to redistribute the original HDF and CFG, including the contents of the HDF, in this package. The launcher files remain unchanged, with the original name and branding. Treat these files as third-party material, subject to Team Pandory's applicable terms (see [Pandory1200](https://teampandory.itch.io/pandory1200) and [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)). The permission confirmed for this release does not imply permission to modify or rename the launcher, commercially redistribute it, or redistribute the full Pandory package. Additional static runtime license notices are included.
 
 This project is independent and is not an official release of RGL, Amiberry or Team Pandory.
+
+This release is provided "as is". Use at your own risk.
